@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS",  // 关键：指定模块系统为 CommonJS（避免 ESM 冲突）
+    "target": "ES2016",    // 编译目标 JavaScript 版本
+    "esModuleInterop": true,  // 允许 CommonJS 和 ES 模块互操作
+    "skipLibCheck": true,  // 跳过库文件类型检查
+    "forceConsistentCasingInFileNames": true  // 强制文件名大小写一致
+  }
+}
